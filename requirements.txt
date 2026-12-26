@@ -1,0 +1,7 @@
+torch>=2.0
+torchvision>=0.15
+pyarrow>=14
+pillow>=10
+numpy>=1.24
+matplotlib>=3.7
+pytest>=7.4
