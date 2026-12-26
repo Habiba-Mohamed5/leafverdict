@@ -1,4 +1,4 @@
-# Plant Disease Detection
+# LeafVerdict
 
 A leaf photo in, a diagnosis out: 15 classes of plant / disease from the
 PlantVillage dataset, using a MobileNetV3-Small fine-tuned from ImageNet
